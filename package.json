@@ -1,0 +1,14 @@
+{
+  "name": "justicode-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd client && npm run dev\" \"cd server && npm run dev\"",
+    "install-all": "npm --prefix client install && npm --prefix server install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.3"
+  }
+}

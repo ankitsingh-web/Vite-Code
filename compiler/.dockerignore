@@ -1,0 +1,6 @@
+.codes
+.inputs
+.outputs
+.node_modules
+*.log
+.env
